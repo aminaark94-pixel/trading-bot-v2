@@ -3,18 +3,18 @@
     {
       "bot_id": "bot1",
       "bot_name": "Trend Rider",
-      "wins": 183,
+      "wins": 185,
       "losses": 245,
-      "total": 428,
-      "win_rate": 42.8
+      "total": 430,
+      "win_rate": 43.0
     },
     {
       "bot_id": "bot2",
       "bot_name": "Reversal Hunter",
       "wins": 133,
-      "losses": 171,
-      "total": 304,
-      "win_rate": 43.8
+      "losses": 172,
+      "total": 305,
+      "win_rate": 43.6
     },
     {
       "bot_id": "bot3",
@@ -60,9 +60,9 @@
       "bot_id": "bot8",
       "bot_name": "ICT SMC Liquidity Hunter",
       "wins": 121,
-      "losses": 209,
-      "total": 330,
-      "win_rate": 36.7
+      "losses": 210,
+      "total": 331,
+      "win_rate": 36.6
     },
     {
       "bot_id": "bot9",
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-11-28T10:52:57.909601+00:00",
+  "last_run": "2026-11-28T18:35:02.668795+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
