@@ -1,8 +1,8 @@
 {
   "started_at": "2026-09-04T14:58:41.460344+00:00",
-  "last_run": "2026-12-01T21:47:35.011300+00:00",
-  "uptime_seconds": 7627733,
-  "open_signals": 18,
+  "last_run": "2026-12-02T17:06:52.712033+00:00",
+  "uptime_seconds": 7697291,
+  "open_signals": 17,
   "closed_trades": 400,
   "ai_enabled": false
 }
