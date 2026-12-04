@@ -107,6 +107,22 @@
   "bot8": [],
   "bot9": [
     {
+      "key": "ETHUSDT",
+      "bot_id": "bot9",
+      "bot_name": "Supertrend + Kumo Cloud",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "entry": 1548.62,
+      "tp": 1513.580364,
+      "sl": 1568.086464,
+      "score": 75,
+      "provider": "Technical",
+      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 41.33 confirming momentum.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-04 14:50:41",
+      "copy_payload": "Coin: ETHUSDT\nSide: SHORT\nTime: 2026-12-04 14:50:41\nEntry: 1548.62\nTP: 1513.580364\nSL: 1568.086464"
+    },
+    {
       "key": "SUIUSDT",
       "bot_id": "bot9",
       "bot_name": "Supertrend + Kumo Cloud",
@@ -137,22 +153,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-03 23:47:09",
       "copy_payload": "Coin: LINKUSDT\nSide: SHORT\nTime: 2026-12-03 23:47:09\nEntry: 8.474\nTP: 8.247041\nSL: 8.600089"
-    },
-    {
-      "key": "XRPUSDT",
-      "bot_id": "bot9",
-      "bot_name": "Supertrend + Kumo Cloud",
-      "symbol": "XRPUSDT",
-      "direction": "SHORT",
-      "entry": 0.8443,
-      "tp": 0.820119,
-      "sl": 0.857734,
-      "score": 75,
-      "provider": "Technical",
-      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 30.34 confirming momentum.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-03 23:46:55",
-      "copy_payload": "Coin: XRPUSDT\nSide: SHORT\nTime: 2026-12-03 23:46:55\nEntry: 0.8443\nTP: 0.820119\nSL: 0.857734"
     }
   ],
   "bot10": [
@@ -206,5 +206,22 @@
     }
   ],
   "bot11": [],
-  "bot12": []
+  "bot12": [
+    {
+      "key": "NEARUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "NEARUSDT",
+      "direction": "LONG",
+      "entry": 3.26,
+      "tp": 3.321065,
+      "sl": 3.21929,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 41.11 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-04 14:51:11",
+      "copy_payload": "Coin: NEARUSDT\nSide: LONG\nTime: 2026-12-04 14:51:11\nEntry: 3.26\nTP: 3.321065\nSL: 3.21929"
+    }
+  ]
 }

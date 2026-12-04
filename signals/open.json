@@ -1,5 +1,37 @@
 [
   {
+    "key": "NEARUSDT",
+    "bot_id": "bot12",
+    "bot_name": "Pullback Pro V3",
+    "symbol": "NEARUSDT",
+    "direction": "LONG",
+    "entry": 3.26,
+    "tp": 3.321065,
+    "sl": 3.21929,
+    "score": 74,
+    "provider": "Technical",
+    "reason": "1h EMA12/26 trend confirmed + 5m RSI 41.11 aggressive pullback zone.",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-04 14:51:11",
+    "copy_payload": "Coin: NEARUSDT\nSide: LONG\nTime: 2026-12-04 14:51:11\nEntry: 3.26\nTP: 3.321065\nSL: 3.21929"
+  },
+  {
+    "key": "ETHUSDT",
+    "bot_id": "bot9",
+    "bot_name": "Supertrend + Kumo Cloud",
+    "symbol": "ETHUSDT",
+    "direction": "SHORT",
+    "entry": 1548.62,
+    "tp": 1513.580364,
+    "sl": 1568.086464,
+    "score": 75,
+    "provider": "Technical",
+    "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 41.33 confirming momentum.",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-04 14:50:41",
+    "copy_payload": "Coin: ETHUSDT\nSide: SHORT\nTime: 2026-12-04 14:50:41\nEntry: 1548.62\nTP: 1513.580364\nSL: 1568.086464"
+  },
+  {
     "key": "POLUSDT",
     "bot_id": "bot10",
     "bot_name": "Triple Supertrend",
@@ -126,22 +158,6 @@
     "status": "waiting_entry",
     "timestamp": "2026-12-03 23:46:57",
     "copy_payload": "Coin: DOGEUSDT\nSide: SHORT\nTime: 2026-12-03 23:46:57\nEntry: 0.05489\nTP: 0.052663\nSL: 0.055747"
-  },
-  {
-    "key": "XRPUSDT",
-    "bot_id": "bot9",
-    "bot_name": "Supertrend + Kumo Cloud",
-    "symbol": "XRPUSDT",
-    "direction": "SHORT",
-    "entry": 0.8443,
-    "tp": 0.820119,
-    "sl": 0.857734,
-    "score": 75,
-    "provider": "Technical",
-    "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 30.34 confirming momentum.",
-    "status": "waiting_entry",
-    "timestamp": "2026-12-03 23:46:55",
-    "copy_payload": "Coin: XRPUSDT\nSide: SHORT\nTime: 2026-12-03 23:46:55\nEntry: 0.8443\nTP: 0.820119\nSL: 0.857734"
   },
   {
     "key": "BNBUSDT",

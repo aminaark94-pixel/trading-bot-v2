@@ -1,24 +1,5 @@
 [
   {
-    "key": "DOGEUSDT",
-    "bot_id": "bot1",
-    "bot_name": "Trend Rider",
-    "symbol": "DOGEUSDT",
-    "direction": "SHORT",
-    "entry": 0.06488,
-    "tp": 0.063203,
-    "sl": 0.065812,
-    "score": 80,
-    "provider": "Technical",
-    "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 44.15).",
-    "status": "waiting_entry",
-    "timestamp": "2026-11-13 21:44:42",
-    "copy_payload": "Coin: DOGEUSDT\nSide: SHORT\nTime: 2026-11-13 21:44:42\nEntry: 0.06488\nTP: 0.063203\nSL: 0.065812",
-    "result": "TP_HIT",
-    "close_price": 0.06277,
-    "closed_at": "2026-11-14 14:07:54"
-  },
-  {
     "key": "BNBUSDT",
     "bot_id": "bot10",
     "bot_name": "Triple Supertrend",
@@ -7598,5 +7579,24 @@
     "result": "TP_HIT",
     "close_price": 52029.77,
     "closed_at": "2026-12-03 23:46:23"
+  },
+  {
+    "key": "XRPUSDT",
+    "bot_id": "bot9",
+    "bot_name": "Supertrend + Kumo Cloud",
+    "symbol": "XRPUSDT",
+    "direction": "SHORT",
+    "entry": 0.8443,
+    "tp": 0.820119,
+    "sl": 0.857734,
+    "score": 75,
+    "provider": "Technical",
+    "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 30.34 confirming momentum.",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-03 23:46:55",
+    "copy_payload": "Coin: XRPUSDT\nSide: SHORT\nTime: 2026-12-03 23:46:55\nEntry: 0.8443\nTP: 0.820119\nSL: 0.857734",
+    "result": "TP_HIT",
+    "close_price": 0.8178,
+    "closed_at": "2026-12-04 14:50:22"
   }
 ]
