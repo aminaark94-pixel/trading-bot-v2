@@ -1,24 +1,5 @@
 [
   {
-    "key": "RENDERUSDT",
-    "bot_id": "bot4",
-    "bot_name": "Scalper Precision",
-    "symbol": "RENDERUSDT",
-    "direction": "SHORT",
-    "entry": 1.402,
-    "tp": 1.367866,
-    "sl": 1.430445,
-    "score": 72,
-    "provider": "Technical",
-    "reason": "MACD line just crossed its signal line (fast momentum flip).",
-    "status": "waiting_entry",
-    "timestamp": "2026-11-15 01:12:40",
-    "copy_payload": "Coin: RENDERUSDT\nSide: SHORT\nTime: 2026-11-15 01:12:40\nEntry: 1.402\nTP: 1.367866\nSL: 1.430445",
-    "result": "TP_HIT",
-    "close_price": 1.359,
-    "closed_at": "2026-11-15 04:52:34"
-  },
-  {
     "key": "STXUSDT",
     "bot_id": "bot5",
     "bot_name": "Conservative Swing",
@@ -7598,5 +7579,24 @@
     "result": "SL_HIT",
     "close_price": 445.91,
     "closed_at": "2026-12-05 13:58:41"
+  },
+  {
+    "key": "BCHUSDT",
+    "bot_id": "bot10",
+    "bot_name": "Triple Supertrend",
+    "symbol": "BCHUSDT",
+    "direction": "SHORT",
+    "entry": 168.3,
+    "tp": 162.758925,
+    "sl": 171.070538,
+    "score": 82,
+    "provider": "Technical",
+    "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-05 13:59:34",
+    "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2026-12-05 13:59:34\nEntry: 168.3\nTP: 162.758925\nSL: 171.070538",
+    "result": "TP_HIT",
+    "close_price": 159.7,
+    "closed_at": "2026-12-05 22:43:26"
   }
 ]
