@@ -1,9 +1,74 @@
 {
-  "bot1": [],
+  "bot1": [
+    {
+      "key": "APTUSDT",
+      "bot_id": "bot1",
+      "bot_name": "Trend Rider",
+      "symbol": "APTUSDT",
+      "direction": "SHORT",
+      "entry": 0.3641,
+      "tp": 0.353664,
+      "sl": 0.369897,
+      "score": 80,
+      "provider": "Technical",
+      "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 44.8).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:12",
+      "copy_payload": "Coin: APTUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:12\nEntry: 0.3641\nTP: 0.353664\nSL: 0.369897"
+    },
+    {
+      "key": "NEARUSDT",
+      "bot_id": "bot1",
+      "bot_name": "Trend Rider",
+      "symbol": "NEARUSDT",
+      "direction": "SHORT",
+      "entry": 2.952,
+      "tp": 2.873782,
+      "sl": 2.995455,
+      "score": 80,
+      "provider": "Technical",
+      "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 45.54).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:08",
+      "copy_payload": "Coin: NEARUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:08\nEntry: 2.952\nTP: 2.873782\nSL: 2.995455"
+    },
+    {
+      "key": "DOTUSDT",
+      "bot_id": "bot1",
+      "bot_name": "Trend Rider",
+      "symbol": "DOTUSDT",
+      "direction": "SHORT",
+      "entry": 0.525,
+      "tp": 0.51389,
+      "sl": 0.531172,
+      "score": 80,
+      "provider": "Technical",
+      "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 47.39).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:05",
+      "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:05\nEntry: 0.525\nTP: 0.51389\nSL: 0.531172"
+    }
+  ],
   "bot2": [],
   "bot3": [],
   "bot4": [],
   "bot5": [
+    {
+      "key": "INJUSDT",
+      "bot_id": "bot5",
+      "bot_name": "Conservative Swing",
+      "symbol": "INJUSDT",
+      "direction": "SHORT",
+      "entry": 5.318,
+      "tp": 5.081775,
+      "sl": 5.408856,
+      "score": 87,
+      "provider": "Technical",
+      "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:39",
+      "copy_payload": "Coin: INJUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:39\nEntry: 5.318\nTP: 5.081775\nSL: 5.408856"
+    },
     {
       "key": "LTCUSDT",
       "bot_id": "bot5",
@@ -23,7 +88,24 @@
   ],
   "bot6": [],
   "bot7": [],
-  "bot8": [],
+  "bot8": [
+    {
+      "key": "STXUSDT",
+      "bot_id": "bot8",
+      "bot_name": "ICT SMC Liquidity Hunter",
+      "symbol": "STXUSDT",
+      "direction": "LONG",
+      "entry": 0.2077,
+      "tp": 0.213603,
+      "sl": 0.204748,
+      "score": 76,
+      "provider": "Technical",
+      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:46",
+      "copy_payload": "Coin: STXUSDT\nSide: LONG\nTime: 2026-12-07 02:24:46\nEntry: 0.2077\nTP: 0.213603\nSL: 0.204748"
+    }
+  ],
   "bot9": [
     {
       "key": "SOLUSDT",
@@ -76,6 +158,22 @@
   ],
   "bot10": [
     {
+      "key": "FETUSDT",
+      "bot_id": "bot10",
+      "bot_name": "Triple Supertrend",
+      "symbol": "FETUSDT",
+      "direction": "SHORT",
+      "entry": 0.0955,
+      "tp": 0.092647,
+      "sl": 0.096927,
+      "score": 82,
+      "provider": "Technical",
+      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:32",
+      "copy_payload": "Coin: FETUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:32\nEntry: 0.0955\nTP: 0.092647\nSL: 0.096927"
+    },
+    {
       "key": "LINKUSDT",
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
@@ -94,6 +192,38 @@
   ],
   "bot11": [],
   "bot12": [
+    {
+      "key": "RENDERUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "RENDERUSDT",
+      "direction": "LONG",
+      "entry": 1.069,
+      "tp": 1.078085,
+      "sl": 1.062943,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 41.94 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:36",
+      "copy_payload": "Coin: RENDERUSDT\nSide: LONG\nTime: 2026-12-07 02:24:36\nEntry: 1.069\nTP: 1.078085\nSL: 1.062943"
+    },
+    {
+      "key": "SUIUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "SUIUSDT",
+      "direction": "LONG",
+      "entry": 0.5911,
+      "tp": 0.59554,
+      "sl": 0.58814,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 42.0 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-07 02:24:09",
+      "copy_payload": "Coin: SUIUSDT\nSide: LONG\nTime: 2026-12-07 02:24:09\nEntry: 0.5911\nTP: 0.59554\nSL: 0.58814"
+    },
     {
       "key": "FILUSDT",
       "bot_id": "bot12",
