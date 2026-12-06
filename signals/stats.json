@@ -4,9 +4,9 @@
       "bot_id": "bot1",
       "bot_name": "Trend Rider",
       "wins": 193,
-      "losses": 254,
-      "total": 447,
-      "win_rate": 43.2
+      "losses": 256,
+      "total": 449,
+      "win_rate": 43.0
     },
     {
       "bot_id": "bot2",
@@ -28,17 +28,17 @@
       "bot_id": "bot4",
       "bot_name": "Scalper Precision",
       "wins": 199,
-      "losses": 211,
-      "total": 410,
-      "win_rate": 48.5
+      "losses": 212,
+      "total": 411,
+      "win_rate": 48.4
     },
     {
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
       "wins": 116,
-      "losses": 168,
-      "total": 284,
-      "win_rate": 40.8
+      "losses": 170,
+      "total": 286,
+      "win_rate": 40.6
     },
     {
       "bot_id": "bot6",
@@ -60,9 +60,9 @@
       "bot_id": "bot8",
       "bot_name": "ICT SMC Liquidity Hunter",
       "wins": 126,
-      "losses": 214,
-      "total": 340,
-      "win_rate": 37.1
+      "losses": 215,
+      "total": 341,
+      "win_rate": 37.0
     },
     {
       "bot_id": "bot9",
@@ -92,9 +92,9 @@
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
       "wins": 335,
-      "losses": 398,
-      "total": 733,
-      "win_rate": 45.7
+      "losses": 399,
+      "total": 734,
+      "win_rate": 45.6
     }
   ],
   "winner": {
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-12-05T23:30:29.589092+00:00",
+  "last_run": "2026-12-06T04:10:32.120446+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
