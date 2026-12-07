@@ -1,5 +1,37 @@
 [
   {
+    "key": "BCHUSDT",
+    "bot_id": "bot8",
+    "bot_name": "ICT SMC Liquidity Hunter",
+    "symbol": "BCHUSDT",
+    "direction": "SHORT",
+    "entry": 182.6,
+    "tp": 177.901439,
+    "sl": 184.94928,
+    "score": 76,
+    "provider": "Technical",
+    "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-07 07:43:43",
+    "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2026-12-07 07:43:43\nEntry: 182.6\nTP: 177.901439\nSL: 184.94928"
+  },
+  {
+    "key": "NEARUSDT",
+    "bot_id": "bot1",
+    "bot_name": "Trend Rider",
+    "symbol": "NEARUSDT",
+    "direction": "SHORT",
+    "entry": 2.831,
+    "tp": 2.755305,
+    "sl": 2.873053,
+    "score": 80,
+    "provider": "Technical",
+    "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 35.18).",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-07 07:43:31",
+    "copy_payload": "Coin: NEARUSDT\nSide: SHORT\nTime: 2026-12-07 07:43:31\nEntry: 2.831\nTP: 2.755305\nSL: 2.873053"
+  },
+  {
     "key": "STXUSDT",
     "bot_id": "bot8",
     "bot_name": "ICT SMC Liquidity Hunter",
@@ -30,22 +62,6 @@
     "status": "waiting_entry",
     "timestamp": "2026-12-07 02:24:39",
     "copy_payload": "Coin: INJUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:39\nEntry: 5.318\nTP: 5.081775\nSL: 5.408856"
-  },
-  {
-    "key": "RENDERUSDT",
-    "bot_id": "bot12",
-    "bot_name": "Pullback Pro V3",
-    "symbol": "RENDERUSDT",
-    "direction": "LONG",
-    "entry": 1.069,
-    "tp": 1.078085,
-    "sl": 1.062943,
-    "score": 74,
-    "provider": "Technical",
-    "reason": "1h EMA12/26 trend confirmed + 5m RSI 41.94 aggressive pullback zone.",
-    "status": "waiting_entry",
-    "timestamp": "2026-12-07 02:24:36",
-    "copy_payload": "Coin: RENDERUSDT\nSide: LONG\nTime: 2026-12-07 02:24:36\nEntry: 1.069\nTP: 1.078085\nSL: 1.062943"
   },
   {
     "key": "FETUSDT",
@@ -96,22 +112,6 @@
     "copy_payload": "Coin: SUIUSDT\nSide: LONG\nTime: 2026-12-07 02:24:09\nEntry: 0.5911\nTP: 0.59554\nSL: 0.58814"
   },
   {
-    "key": "NEARUSDT",
-    "bot_id": "bot1",
-    "bot_name": "Trend Rider",
-    "symbol": "NEARUSDT",
-    "direction": "SHORT",
-    "entry": 2.952,
-    "tp": 2.873782,
-    "sl": 2.995455,
-    "score": 80,
-    "provider": "Technical",
-    "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 45.54).",
-    "status": "waiting_entry",
-    "timestamp": "2026-12-07 02:24:08",
-    "copy_payload": "Coin: NEARUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:08\nEntry: 2.952\nTP: 2.873782\nSL: 2.995455"
-  },
-  {
     "key": "DOTUSDT",
     "bot_id": "bot1",
     "bot_name": "Trend Rider",
@@ -126,22 +126,6 @@
     "status": "waiting_entry",
     "timestamp": "2026-12-07 02:24:05",
     "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2026-12-07 02:24:05\nEntry: 0.525\nTP: 0.51389\nSL: 0.531172"
-  },
-  {
-    "key": "FILUSDT",
-    "bot_id": "bot12",
-    "bot_name": "Pullback Pro V3",
-    "symbol": "FILUSDT",
-    "direction": "SHORT",
-    "entry": 0.4118,
-    "tp": 0.403745,
-    "sl": 0.41717,
-    "score": 74,
-    "provider": "Technical",
-    "reason": "1h EMA12/26 trend confirmed + 5m RSI 58.86 aggressive pullback zone.",
-    "status": "waiting_entry",
-    "timestamp": "2026-12-06 18:21:44",
-    "copy_payload": "Coin: FILUSDT\nSide: SHORT\nTime: 2026-12-06 18:21:44\nEntry: 0.4118\nTP: 0.403745\nSL: 0.41717"
   },
   {
     "key": "SOLUSDT",
@@ -190,22 +174,6 @@
     "status": "waiting_entry",
     "timestamp": "2026-12-06 18:20:22",
     "copy_payload": "Coin: BTCUSDT\nSide: LONG\nTime: 2026-12-06 18:20:22\nEntry: 46612.58\nTP: 48266.948517\nSL: 45693.486379"
-  },
-  {
-    "key": "LTCUSDT",
-    "bot_id": "bot5",
-    "bot_name": "Conservative Swing",
-    "symbol": "LTCUSDT",
-    "direction": "SHORT",
-    "entry": 33.81,
-    "tp": 30.696552,
-    "sl": 35.00748,
-    "score": 87,
-    "provider": "Technical",
-    "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
-    "status": "waiting_entry",
-    "timestamp": "2026-12-05 06:12:02",
-    "copy_payload": "Coin: LTCUSDT\nSide: SHORT\nTime: 2026-12-05 06:12:02\nEntry: 33.81\nTP: 30.696552\nSL: 35.00748"
   },
   {
     "key": "LINKUSDT",
