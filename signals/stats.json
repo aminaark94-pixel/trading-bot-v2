@@ -4,9 +4,9 @@
       "bot_id": "bot1",
       "bot_name": "Trend Rider",
       "wins": 198,
-      "losses": 262,
-      "total": 460,
-      "win_rate": 43.0
+      "losses": 265,
+      "total": 463,
+      "win_rate": 42.8
     },
     {
       "bot_id": "bot2",
@@ -36,9 +36,9 @@
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
       "wins": 119,
-      "losses": 174,
-      "total": 293,
-      "win_rate": 40.6
+      "losses": 176,
+      "total": 295,
+      "win_rate": 40.3
     },
     {
       "bot_id": "bot6",
@@ -59,26 +59,26 @@
     {
       "bot_id": "bot8",
       "bot_name": "ICT SMC Liquidity Hunter",
-      "wins": 135,
+      "wins": 137,
       "losses": 222,
-      "total": 357,
-      "win_rate": 37.8
+      "total": 359,
+      "win_rate": 38.2
     },
     {
       "bot_id": "bot9",
       "bot_name": "Supertrend + Kumo Cloud",
       "wins": 206,
-      "losses": 311,
-      "total": 517,
+      "losses": 312,
+      "total": 518,
       "win_rate": 39.8
     },
     {
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
       "wins": 190,
-      "losses": 285,
-      "total": 475,
-      "win_rate": 40.0
+      "losses": 286,
+      "total": 476,
+      "win_rate": 39.9
     },
     {
       "bot_id": "bot11",
@@ -92,9 +92,9 @@
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
       "wins": 340,
-      "losses": 409,
-      "total": 749,
-      "win_rate": 45.4
+      "losses": 410,
+      "total": 750,
+      "win_rate": 45.3
     }
   ],
   "winner": {
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-12-11T20:20:46.241940+00:00",
+  "last_run": "2026-12-12T10:39:39.760216+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
