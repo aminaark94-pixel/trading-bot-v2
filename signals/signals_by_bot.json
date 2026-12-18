@@ -4,6 +4,22 @@
   "bot3": [],
   "bot4": [
     {
+      "key": "POLUSDT",
+      "bot_id": "bot4",
+      "bot_name": "Scalper Precision",
+      "symbol": "POLUSDT",
+      "direction": "SHORT",
+      "entry": 0.0598,
+      "tp": 0.058978,
+      "sl": 0.060484,
+      "score": 72,
+      "provider": "Technical",
+      "reason": "MACD line just crossed its signal line (fast momentum flip).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-19 03:31:37",
+      "copy_payload": "Coin: POLUSDT\nSide: SHORT\nTime: 2026-12-19 03:31:37\nEntry: 0.0598\nTP: 0.058978\nSL: 0.060484"
+    },
+    {
       "key": "LINKUSDT",
       "bot_id": "bot4",
       "bot_name": "Scalper Precision",
@@ -41,22 +57,6 @@
   "bot6": [],
   "bot7": [],
   "bot8": [
-    {
-      "key": "LTCUSDT",
-      "bot_id": "bot8",
-      "bot_name": "ICT SMC Liquidity Hunter",
-      "symbol": "LTCUSDT",
-      "direction": "SHORT",
-      "entry": 41.5,
-      "tp": 40.652194,
-      "sl": 41.923903,
-      "score": 76,
-      "provider": "Technical",
-      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-18 23:51:25",
-      "copy_payload": "Coin: LTCUSDT\nSide: SHORT\nTime: 2026-12-18 23:51:25\nEntry: 41.5\nTP: 40.652194\nSL: 41.923903"
-    },
     {
       "key": "XRPUSDT",
       "bot_id": "bot8",
