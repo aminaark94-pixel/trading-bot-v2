@@ -59,10 +59,10 @@
     {
       "bot_id": "bot8",
       "bot_name": "ICT SMC Liquidity Hunter",
-      "wins": 139,
+      "wins": 140,
       "losses": 239,
-      "total": 378,
-      "win_rate": 36.8
+      "total": 379,
+      "win_rate": 36.9
     },
     {
       "bot_id": "bot9",
@@ -92,9 +92,9 @@
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
       "wins": 348,
-      "losses": 425,
-      "total": 773,
-      "win_rate": 45.0
+      "losses": 427,
+      "total": 775,
+      "win_rate": 44.9
     }
   ],
   "winner": {
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-12-19T17:24:49.464075+00:00",
+  "last_run": "2026-12-19T20:24:49.274137+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
