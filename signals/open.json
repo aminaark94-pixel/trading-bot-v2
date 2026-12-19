@@ -1,5 +1,37 @@
 [
   {
+    "key": "ICPUSDT",
+    "bot_id": "bot8",
+    "bot_name": "ICT SMC Liquidity Hunter",
+    "symbol": "ICPUSDT",
+    "direction": "SHORT",
+    "entry": 1.553,
+    "tp": 1.514525,
+    "sl": 1.572237,
+    "score": 76,
+    "provider": "Technical",
+    "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-19 17:53:11",
+    "copy_payload": "Coin: ICPUSDT\nSide: SHORT\nTime: 2026-12-19 17:53:11\nEntry: 1.553\nTP: 1.514525\nSL: 1.572237"
+  },
+  {
+    "key": "BCHUSDT",
+    "bot_id": "bot5",
+    "bot_name": "Conservative Swing",
+    "symbol": "BCHUSDT",
+    "direction": "SHORT",
+    "entry": 184.9,
+    "tp": 181.054713,
+    "sl": 186.378957,
+    "score": 87,
+    "provider": "Technical",
+    "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
+    "status": "waiting_entry",
+    "timestamp": "2026-12-19 17:53:01",
+    "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2026-12-19 17:53:01\nEntry: 184.9\nTP: 181.054713\nSL: 186.378957"
+  },
+  {
     "key": "STXUSDT",
     "bot_id": "bot5",
     "bot_name": "Conservative Swing",
