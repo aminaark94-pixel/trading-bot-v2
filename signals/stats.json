@@ -27,18 +27,18 @@
     {
       "bot_id": "bot4",
       "bot_name": "Scalper Precision",
-      "wins": 217,
+      "wins": 218,
       "losses": 229,
-      "total": 446,
-      "win_rate": 48.7
+      "total": 447,
+      "win_rate": 48.8
     },
     {
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
-      "wins": 123,
+      "wins": 125,
       "losses": 190,
-      "total": 313,
-      "win_rate": 39.3
+      "total": 315,
+      "win_rate": 39.7
     },
     {
       "bot_id": "bot6",
@@ -75,10 +75,10 @@
     {
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
-      "wins": 209,
+      "wins": 211,
       "losses": 315,
-      "total": 524,
-      "win_rate": 39.9
+      "total": 526,
+      "win_rate": 40.1
     },
     {
       "bot_id": "bot11",
@@ -91,10 +91,10 @@
     {
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
-      "wins": 355,
+      "wins": 357,
       "losses": 433,
-      "total": 788,
-      "win_rate": 45.1
+      "total": 790,
+      "win_rate": 45.2
     }
   ],
   "winner": {
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-12-22T08:54:03.703273+00:00",
+  "last_run": "2026-12-22T16:18:00.977569+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
