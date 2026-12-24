@@ -1,5 +1,38 @@
 {
-  "bot1": [],
+  "bot1": [
+    {
+      "key": "STXUSDT",
+      "bot_id": "bot1",
+      "bot_name": "Trend Rider",
+      "symbol": "STXUSDT",
+      "direction": "SHORT",
+      "entry": 0.1785,
+      "tp": 0.175212,
+      "sl": 0.180326,
+      "score": 80,
+      "provider": "Technical",
+      "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 41.79).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-24 05:59:33",
+      "copy_payload": "Coin: STXUSDT\nSide: SHORT\nTime: 2026-12-24 05:59:33\nEntry: 0.1785\nTP: 0.175212\nSL: 0.180326"
+    },
+    {
+      "key": "APTUSDT",
+      "bot_id": "bot1",
+      "bot_name": "Trend Rider",
+      "symbol": "APTUSDT",
+      "direction": "SHORT",
+      "entry": 0.3443,
+      "tp": 0.339403,
+      "sl": 0.347021,
+      "score": 80,
+      "provider": "Technical",
+      "reason": "Trend DOWN confirmed by EMA9/21 + MACD alignment (RSI 46.62).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-24 05:58:56",
+      "copy_payload": "Coin: APTUSDT\nSide: SHORT\nTime: 2026-12-24 05:58:56\nEntry: 0.3443\nTP: 0.339403\nSL: 0.347021"
+    }
+  ],
   "bot2": [],
   "bot3": [],
   "bot4": [
@@ -92,6 +125,22 @@
   ],
   "bot9": [
     {
+      "key": "AVAXUSDT",
+      "bot_id": "bot9",
+      "bot_name": "Supertrend + Kumo Cloud",
+      "symbol": "AVAXUSDT",
+      "direction": "LONG",
+      "entry": 5.824,
+      "tp": 5.900672,
+      "sl": 5.781405,
+      "score": 75,
+      "provider": "Technical",
+      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 57.02 confirming momentum.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-24 05:58:38",
+      "copy_payload": "Coin: AVAXUSDT\nSide: LONG\nTime: 2026-12-24 05:58:38\nEntry: 5.824\nTP: 5.900672\nSL: 5.781405"
+    },
+    {
       "key": "ADAUSDT",
       "bot_id": "bot9",
       "bot_name": "Supertrend + Kumo Cloud",
@@ -122,22 +171,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-24 01:48:07",
       "copy_payload": "Coin: XRPUSDT\nSide: LONG\nTime: 2026-12-24 01:48:07\nEntry: 0.7748\nTP: 0.78387\nSL: 0.769762"
-    },
-    {
-      "key": "SOLUSDT",
-      "bot_id": "bot9",
-      "bot_name": "Supertrend + Kumo Cloud",
-      "symbol": "SOLUSDT",
-      "direction": "LONG",
-      "entry": 59.54,
-      "tp": 60.400514,
-      "sl": 59.061937,
-      "score": 75,
-      "provider": "Technical",
-      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 61.89 confirming momentum.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-24 01:48:03",
-      "copy_payload": "Coin: SOLUSDT\nSide: LONG\nTime: 2026-12-24 01:48:03\nEntry: 59.54\nTP: 60.400514\nSL: 59.061937"
     }
   ],
   "bot10": [
@@ -177,6 +210,22 @@
   "bot11": [],
   "bot12": [
     {
+      "key": "SOLUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "SOLUSDT",
+      "direction": "LONG",
+      "entry": 58.89,
+      "tp": 59.228963,
+      "sl": 58.664025,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 38.65 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-24 05:58:32",
+      "copy_payload": "Coin: SOLUSDT\nSide: LONG\nTime: 2026-12-24 05:58:32\nEntry: 58.89\nTP: 59.228963\nSL: 58.664025"
+    },
+    {
       "key": "FILUSDT",
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
@@ -191,22 +240,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-24 01:49:21",
       "copy_payload": "Coin: FILUSDT\nSide: SHORT\nTime: 2026-12-24 01:49:21\nEntry: 0.4427\nTP: 0.439753\nSL: 0.444664"
-    },
-    {
-      "key": "STXUSDT",
-      "bot_id": "bot12",
-      "bot_name": "Pullback Pro V3",
-      "symbol": "STXUSDT",
-      "direction": "SHORT",
-      "entry": 0.1831,
-      "tp": 0.181767,
-      "sl": 0.183989,
-      "score": 74,
-      "provider": "Technical",
-      "reason": "1h EMA12/26 trend confirmed + 5m RSI 59.45 aggressive pullback zone.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-24 01:49:17",
-      "copy_payload": "Coin: STXUSDT\nSide: SHORT\nTime: 2026-12-24 01:49:17\nEntry: 0.1831\nTP: 0.181767\nSL: 0.183989"
     },
     {
       "key": "LINKUSDT",
