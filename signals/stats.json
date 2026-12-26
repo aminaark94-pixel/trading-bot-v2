@@ -11,10 +11,10 @@
     {
       "bot_id": "bot2",
       "bot_name": "Reversal Hunter",
-      "wins": 142,
+      "wins": 143,
       "losses": 181,
-      "total": 323,
-      "win_rate": 44.0
+      "total": 324,
+      "win_rate": 44.1
     },
     {
       "bot_id": "bot3",
@@ -35,10 +35,10 @@
     {
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
-      "wins": 125,
+      "wins": 126,
       "losses": 198,
-      "total": 323,
-      "win_rate": 38.7
+      "total": 324,
+      "win_rate": 38.9
     },
     {
       "bot_id": "bot6",
@@ -91,10 +91,10 @@
     {
       "bot_id": "bot12",
       "bot_name": "Pullback Pro V3",
-      "wins": 366,
+      "wins": 367,
       "losses": 447,
-      "total": 813,
-      "win_rate": 45.0
+      "total": 814,
+      "win_rate": 45.1
     }
   ],
   "winner": {
@@ -105,7 +105,7 @@
     "total": 24,
     "win_rate": 54.2
   },
-  "last_run": "2026-12-26T19:50:51.608442+00:00",
+  "last_run": "2026-12-26T23:11:58.349799+00:00",
   "ai_enabled": false,
   "engine": "github-actions"
 }
