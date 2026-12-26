@@ -71,6 +71,22 @@
   "bot4": [],
   "bot5": [
     {
+      "key": "ICPUSDT",
+      "bot_id": "bot5",
+      "bot_name": "Conservative Swing",
+      "symbol": "ICPUSDT",
+      "direction": "SHORT",
+      "entry": 1.414,
+      "tp": 1.386749,
+      "sl": 1.424481,
+      "score": 87,
+      "provider": "Technical",
+      "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-26 20:58:05",
+      "copy_payload": "Coin: ICPUSDT\nSide: SHORT\nTime: 2026-12-26 20:58:05\nEntry: 1.414\nTP: 1.386749\nSL: 1.424481"
+    },
+    {
       "key": "STXUSDT",
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
@@ -87,7 +103,24 @@
       "copy_payload": "Coin: STXUSDT\nSide: SHORT\nTime: 2026-12-26 08:11:44\nEntry: 0.1857\nTP: 0.182061\nSL: 0.1871"
     }
   ],
-  "bot6": [],
+  "bot6": [
+    {
+      "key": "FETUSDT",
+      "bot_id": "bot6",
+      "bot_name": "Pullback Hunter (Bot C)",
+      "symbol": "FETUSDT",
+      "direction": "SHORT",
+      "entry": 0.0798,
+      "tp": 0.078588,
+      "sl": 0.080557,
+      "score": 76,
+      "provider": "Technical",
+      "reason": "1H trend DOWN (-0.47% EMA20/50 gap) + RSI 50.71 pullback zone, confirmed by 15m volume contraction->expansion.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-26 20:58:09",
+      "copy_payload": "Coin: FETUSDT\nSide: SHORT\nTime: 2026-12-26 20:58:09\nEntry: 0.0798\nTP: 0.078588\nSL: 0.080557"
+    }
+  ],
   "bot7": [],
   "bot8": [
     {
@@ -141,6 +174,22 @@
   ],
   "bot9": [
     {
+      "key": "ETHUSDT",
+      "bot_id": "bot9",
+      "bot_name": "Supertrend + Kumo Cloud",
+      "symbol": "ETHUSDT",
+      "direction": "LONG",
+      "entry": 1575.8,
+      "tp": 1591.748691,
+      "sl": 1566.939617,
+      "score": 75,
+      "provider": "Technical",
+      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 53.39 confirming momentum.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-26 20:57:16",
+      "copy_payload": "Coin: ETHUSDT\nSide: LONG\nTime: 2026-12-26 20:57:16\nEntry: 1575.8\nTP: 1591.748691\nSL: 1566.939617"
+    },
+    {
       "key": "XRPUSDT",
       "bot_id": "bot9",
       "bot_name": "Supertrend + Kumo Cloud",
@@ -155,22 +204,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-26 08:10:45",
       "copy_payload": "Coin: XRPUSDT\nSide: SHORT\nTime: 2026-12-26 08:10:45\nEntry: 0.8088\nTP: 0.799736\nSL: 0.813835"
-    },
-    {
-      "key": "BNBUSDT",
-      "bot_id": "bot9",
-      "bot_name": "Supertrend + Kumo Cloud",
-      "symbol": "BNBUSDT",
-      "direction": "SHORT",
-      "entry": 464.0,
-      "tp": 459.905701,
-      "sl": 466.27461,
-      "score": 75,
-      "provider": "Technical",
-      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 38.01 confirming momentum.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-26 08:10:43",
-      "copy_payload": "Coin: BNBUSDT\nSide: SHORT\nTime: 2026-12-26 08:10:43\nEntry: 464.0\nTP: 459.905701\nSL: 466.27461"
     },
     {
       "key": "SOLUSDT",
@@ -191,6 +224,22 @@
   ],
   "bot10": [
     {
+      "key": "BNBUSDT",
+      "bot_id": "bot10",
+      "bot_name": "Triple Supertrend",
+      "symbol": "BNBUSDT",
+      "direction": "LONG",
+      "entry": 466.6,
+      "tp": 470.789761,
+      "sl": 464.50512,
+      "score": 82,
+      "provider": "Technical",
+      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-26 20:57:22",
+      "copy_payload": "Coin: BNBUSDT\nSide: LONG\nTime: 2026-12-26 20:57:22\nEntry: 466.6\nTP: 470.789761\nSL: 464.50512"
+    },
+    {
       "key": "DOGEUSDT",
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
@@ -205,22 +254,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-26 14:47:54",
       "copy_payload": "Coin: DOGEUSDT\nSide: SHORT\nTime: 2026-12-26 14:47:54\nEntry: 0.04914\nTP: 0.048669\nSL: 0.049376"
-    },
-    {
-      "key": "ETHUSDT",
-      "bot_id": "bot10",
-      "bot_name": "Triple Supertrend",
-      "symbol": "ETHUSDT",
-      "direction": "SHORT",
-      "entry": 1564.78,
-      "tp": 1551.0904,
-      "sl": 1571.6248,
-      "score": 82,
-      "provider": "Technical",
-      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-26 14:47:46",
-      "copy_payload": "Coin: ETHUSDT\nSide: SHORT\nTime: 2026-12-26 14:47:46\nEntry: 1564.78\nTP: 1551.0904\nSL: 1571.6248"
     },
     {
       "key": "FILUSDT",
@@ -257,5 +290,22 @@
       "copy_payload": "Coin: UNIUSDT\nSide: SHORT\nTime: 2026-12-26 08:11:23\nEntry: 4.417\nTP: 4.339787\nSL: 4.452097"
     }
   ],
-  "bot12": []
+  "bot12": [
+    {
+      "key": "RENDERUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "RENDERUSDT",
+      "direction": "SHORT",
+      "entry": 1.03,
+      "tp": 1.023728,
+      "sl": 1.034182,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 64.94 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-26 20:58:13",
+      "copy_payload": "Coin: RENDERUSDT\nSide: SHORT\nTime: 2026-12-26 20:58:13\nEntry: 1.03\nTP: 1.023728\nSL: 1.034182"
+    }
+  ]
 }
