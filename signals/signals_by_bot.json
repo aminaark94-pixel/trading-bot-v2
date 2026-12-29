@@ -53,6 +53,38 @@
   "bot3": [],
   "bot4": [
     {
+      "key": "STXUSDT",
+      "bot_id": "bot4",
+      "bot_name": "Scalper Precision",
+      "symbol": "STXUSDT",
+      "direction": "SHORT",
+      "entry": 0.1732,
+      "tp": 0.17145,
+      "sl": 0.174658,
+      "score": 72,
+      "provider": "Technical",
+      "reason": "MACD line just crossed its signal line (fast momentum flip).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-29 06:04:38",
+      "copy_payload": "Coin: STXUSDT\nSide: SHORT\nTime: 2026-12-29 06:04:38\nEntry: 0.1732\nTP: 0.17145\nSL: 0.174658"
+    },
+    {
+      "key": "DOTUSDT",
+      "bot_id": "bot4",
+      "bot_name": "Scalper Precision",
+      "symbol": "DOTUSDT",
+      "direction": "SHORT",
+      "entry": 0.514,
+      "tp": 0.508629,
+      "sl": 0.518476,
+      "score": 72,
+      "provider": "Technical",
+      "reason": "MACD line just crossed its signal line (fast momentum flip).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-29 06:03:51",
+      "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2026-12-29 06:03:51\nEntry: 0.514\nTP: 0.508629\nSL: 0.518476"
+    },
+    {
       "key": "INJUSDT",
       "bot_id": "bot4",
       "bot_name": "Scalper Precision",
@@ -119,42 +151,26 @@
       "copy_payload": "Coin: SUIUSDT\nSide: SHORT\nTime: 2026-12-28 05:14:59\nEntry: 0.564\nTP: 0.548168\nSL: 0.570089"
     }
   ],
-  "bot6": [],
-  "bot7": [],
-  "bot8": [
+  "bot6": [
     {
-      "key": "UNIUSDT",
-      "bot_id": "bot8",
-      "bot_name": "ICT SMC Liquidity Hunter",
-      "symbol": "UNIUSDT",
-      "direction": "LONG",
-      "entry": 4.463,
-      "tp": 4.554185,
-      "sl": 4.417408,
+      "key": "ICPUSDT",
+      "bot_id": "bot6",
+      "bot_name": "Pullback Hunter (Bot C)",
+      "symbol": "ICPUSDT",
+      "direction": "SHORT",
+      "entry": 1.394,
+      "tp": 1.374248,
+      "sl": 1.406345,
       "score": 76,
       "provider": "Technical",
-      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+      "reason": "1H trend DOWN (-1.20% EMA20/50 gap) + RSI 57.24 pullback zone, confirmed by 15m volume contraction->expansion.",
       "status": "waiting_entry",
-      "timestamp": "2026-12-28 11:28:30",
-      "copy_payload": "Coin: UNIUSDT\nSide: LONG\nTime: 2026-12-28 11:28:30\nEntry: 4.463\nTP: 4.554185\nSL: 4.417408"
-    },
-    {
-      "key": "NEARUSDT",
-      "bot_id": "bot8",
-      "bot_name": "ICT SMC Liquidity Hunter",
-      "symbol": "NEARUSDT",
-      "direction": "LONG",
-      "entry": 2.118,
-      "tp": 2.173911,
-      "sl": 2.090044,
-      "score": 76,
-      "provider": "Technical",
-      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-28 11:28:11",
-      "copy_payload": "Coin: NEARUSDT\nSide: LONG\nTime: 2026-12-28 11:28:11\nEntry: 2.118\nTP: 2.173911\nSL: 2.090044"
+      "timestamp": "2026-12-29 06:04:19",
+      "copy_payload": "Coin: ICPUSDT\nSide: SHORT\nTime: 2026-12-29 06:04:19\nEntry: 1.394\nTP: 1.374248\nSL: 1.406345"
     }
   ],
+  "bot7": [],
+  "bot8": [],
   "bot9": [
     {
       "key": "XRPUSDT",
@@ -256,5 +272,22 @@
     }
   ],
   "bot11": [],
-  "bot12": []
+  "bot12": [
+    {
+      "key": "BCHUSDT",
+      "bot_id": "bot12",
+      "bot_name": "Pullback Pro V3",
+      "symbol": "BCHUSDT",
+      "direction": "SHORT",
+      "entry": 184.8,
+      "tp": 183.724867,
+      "sl": 185.516756,
+      "score": 74,
+      "provider": "Technical",
+      "reason": "1h EMA12/26 trend confirmed + 5m RSI 69.32 aggressive pullback zone.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-29 06:04:08",
+      "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2026-12-29 06:04:08\nEntry: 184.8\nTP: 183.724867\nSL: 185.516756"
+    }
+  ]
 }
