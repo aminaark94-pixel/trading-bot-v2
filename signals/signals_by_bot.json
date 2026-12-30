@@ -87,20 +87,36 @@
   ],
   "bot5": [
     {
-      "key": "POLUSDT",
+      "key": "DOTUSDT",
       "bot_id": "bot5",
       "bot_name": "Conservative Swing",
-      "symbol": "POLUSDT",
+      "symbol": "DOTUSDT",
       "direction": "SHORT",
-      "entry": 0.05527,
-      "tp": 0.053901,
-      "sl": 0.055796,
+      "entry": 0.517,
+      "tp": 0.50732,
+      "sl": 0.520723,
       "score": 87,
       "provider": "Technical",
       "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
       "status": "waiting_entry",
-      "timestamp": "2026-12-28 22:04:06",
-      "copy_payload": "Coin: POLUSDT\nSide: SHORT\nTime: 2026-12-28 22:04:06\nEntry: 0.05527\nTP: 0.053901\nSL: 0.055796"
+      "timestamp": "2026-12-30 07:51:48",
+      "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2026-12-30 07:51:48\nEntry: 0.517\nTP: 0.50732\nSL: 0.520723"
+    },
+    {
+      "key": "SUIUSDT",
+      "bot_id": "bot5",
+      "bot_name": "Conservative Swing",
+      "symbol": "SUIUSDT",
+      "direction": "SHORT",
+      "entry": 0.5473,
+      "tp": 0.537066,
+      "sl": 0.551236,
+      "score": 87,
+      "provider": "Technical",
+      "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-30 07:51:45",
+      "copy_payload": "Coin: SUIUSDT\nSide: SHORT\nTime: 2026-12-30 07:51:45\nEntry: 0.5473\nTP: 0.537066\nSL: 0.551236"
     },
     {
       "key": "AVAXUSDT",
@@ -117,27 +133,28 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-28 22:03:35",
       "copy_payload": "Coin: AVAXUSDT\nSide: SHORT\nTime: 2026-12-28 22:03:35\nEntry: 5.571\nTP: 5.440965\nSL: 5.621013"
-    },
-    {
-      "key": "SUIUSDT",
-      "bot_id": "bot5",
-      "bot_name": "Conservative Swing",
-      "symbol": "SUIUSDT",
-      "direction": "SHORT",
-      "entry": 0.564,
-      "tp": 0.548168,
-      "sl": 0.570089,
-      "score": 87,
-      "provider": "Technical",
-      "reason": "Trend + EMA + MACD + RSI all confluent \u2014 high-conviction swing setup.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-28 05:14:59",
-      "copy_payload": "Coin: SUIUSDT\nSide: SHORT\nTime: 2026-12-28 05:14:59\nEntry: 0.564\nTP: 0.548168\nSL: 0.570089"
     }
   ],
   "bot6": [],
   "bot7": [],
-  "bot8": [],
+  "bot8": [
+    {
+      "key": "UNIUSDT",
+      "bot_id": "bot8",
+      "bot_name": "ICT SMC Liquidity Hunter",
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "entry": 4.502,
+      "tp": 4.581446,
+      "sl": 4.462277,
+      "score": 76,
+      "provider": "Technical",
+      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-30 07:52:12",
+      "copy_payload": "Coin: UNIUSDT\nSide: LONG\nTime: 2026-12-30 07:52:12\nEntry: 4.502\nTP: 4.581446\nSL: 4.462277"
+    }
+  ],
   "bot9": [
     {
       "key": "LINKUSDT",
@@ -190,6 +207,22 @@
   ],
   "bot10": [
     {
+      "key": "BNBUSDT",
+      "bot_id": "bot10",
+      "bot_name": "Triple Supertrend",
+      "symbol": "BNBUSDT",
+      "direction": "SHORT",
+      "entry": 455.0,
+      "tp": 450.938882,
+      "sl": 457.030559,
+      "score": 82,
+      "provider": "Technical",
+      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+      "status": "waiting_entry",
+      "timestamp": "2026-12-30 07:51:26",
+      "copy_payload": "Coin: BNBUSDT\nSide: SHORT\nTime: 2026-12-30 07:51:26\nEntry: 455.0\nTP: 450.938882\nSL: 457.030559"
+    },
+    {
       "key": "NEARUSDT",
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
@@ -220,58 +253,10 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-28 22:03:58",
       "copy_payload": "Coin: LTCUSDT\nSide: SHORT\nTime: 2026-12-28 22:03:58\nEntry: 39.87\nTP: 38.718581\nSL: 40.445709"
-    },
-    {
-      "key": "BNBUSDT",
-      "bot_id": "bot10",
-      "bot_name": "Triple Supertrend",
-      "symbol": "BNBUSDT",
-      "direction": "SHORT",
-      "entry": 463.8,
-      "tp": 457.560713,
-      "sl": 466.919644,
-      "score": 82,
-      "provider": "Technical",
-      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-28 05:14:47",
-      "copy_payload": "Coin: BNBUSDT\nSide: SHORT\nTime: 2026-12-28 05:14:47\nEntry: 463.8\nTP: 457.560713\nSL: 466.919644"
     }
   ],
   "bot11": [],
   "bot12": [
-    {
-      "key": "APTUSDT",
-      "bot_id": "bot12",
-      "bot_name": "Pullback Pro V3",
-      "symbol": "APTUSDT",
-      "direction": "SHORT",
-      "entry": 0.3285,
-      "tp": 0.32561,
-      "sl": 0.330427,
-      "score": 74,
-      "provider": "Technical",
-      "reason": "1h EMA12/26 trend confirmed + 5m RSI 64.12 aggressive pullback zone.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-30 03:24:59",
-      "copy_payload": "Coin: APTUSDT\nSide: SHORT\nTime: 2026-12-30 03:24:59\nEntry: 0.3285\nTP: 0.32561\nSL: 0.330427"
-    },
-    {
-      "key": "DOTUSDT",
-      "bot_id": "bot12",
-      "bot_name": "Pullback Pro V3",
-      "symbol": "DOTUSDT",
-      "direction": "SHORT",
-      "entry": 0.522,
-      "tp": 0.518092,
-      "sl": 0.524605,
-      "score": 74,
-      "provider": "Technical",
-      "reason": "1h EMA12/26 trend confirmed + 5m RSI 71.63 aggressive pullback zone.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-30 03:24:51",
-      "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2026-12-30 03:24:51\nEntry: 0.522\nTP: 0.518092\nSL: 0.524605"
-    },
     {
       "key": "FILUSDT",
       "bot_id": "bot12",
