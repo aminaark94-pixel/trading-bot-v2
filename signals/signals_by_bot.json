@@ -67,22 +67,6 @@
       "status": "waiting_entry",
       "timestamp": "2027-01-01 04:30:16",
       "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2027-01-01 04:30:16\nEntry: 183.3\nTP: 181.899133\nSL: 184.467389"
-    },
-    {
-      "key": "FILUSDT",
-      "bot_id": "bot4",
-      "bot_name": "Scalper Precision",
-      "symbol": "FILUSDT",
-      "direction": "LONG",
-      "entry": 0.4493,
-      "tp": 0.45468,
-      "sl": 0.444817,
-      "score": 72,
-      "provider": "Technical",
-      "reason": "MACD line just crossed its signal line (fast momentum flip).",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-31 23:12:31",
-      "copy_payload": "Coin: FILUSDT\nSide: LONG\nTime: 2026-12-31 23:12:31\nEntry: 0.4493\nTP: 0.45468\nSL: 0.444817"
     }
   ],
   "bot5": [
@@ -154,25 +138,24 @@
     }
   ],
   "bot7": [],
-  "bot8": [
+  "bot8": [],
+  "bot9": [
     {
       "key": "POLUSDT",
-      "bot_id": "bot8",
-      "bot_name": "ICT SMC Liquidity Hunter",
+      "bot_id": "bot9",
+      "bot_name": "Supertrend + Kumo Cloud",
       "symbol": "POLUSDT",
-      "direction": "LONG",
-      "entry": 0.05534,
-      "tp": 0.056246,
-      "sl": 0.054887,
-      "score": 76,
+      "direction": "SHORT",
+      "entry": 0.05474,
+      "tp": 0.054205,
+      "sl": 0.055037,
+      "score": 75,
       "provider": "Technical",
-      "reason": "Liquidity sweep beyond recent swing high/low with rejection back into range (ICT/SMC).",
+      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 42.05 confirming momentum.",
       "status": "waiting_entry",
-      "timestamp": "2026-12-31 23:12:00",
-      "copy_payload": "Coin: POLUSDT\nSide: LONG\nTime: 2026-12-31 23:12:00\nEntry: 0.05534\nTP: 0.056246\nSL: 0.054887"
-    }
-  ],
-  "bot9": [
+      "timestamp": "2027-01-01 08:55:48",
+      "copy_payload": "Coin: POLUSDT\nSide: SHORT\nTime: 2027-01-01 08:55:48\nEntry: 0.05474\nTP: 0.054205\nSL: 0.055037"
+    },
     {
       "key": "DOTUSDT",
       "bot_id": "bot9",
@@ -188,22 +171,6 @@
       "status": "waiting_entry",
       "timestamp": "2027-01-01 04:30:01",
       "copy_payload": "Coin: DOTUSDT\nSide: SHORT\nTime: 2027-01-01 04:30:01\nEntry: 0.521\nTP: 0.511701\nSL: 0.526167"
-    },
-    {
-      "key": "SOLUSDT",
-      "bot_id": "bot9",
-      "bot_name": "Supertrend + Kumo Cloud",
-      "symbol": "SOLUSDT",
-      "direction": "SHORT",
-      "entry": 59.4,
-      "tp": 58.320184,
-      "sl": 59.999898,
-      "score": 75,
-      "provider": "Technical",
-      "reason": "Price/EMA20/EMA50 aligned (Supertrend-style flip) with RSI 30.68 confirming momentum.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-31 23:11:14",
-      "copy_payload": "Coin: SOLUSDT\nSide: SHORT\nTime: 2026-12-31 23:11:14\nEntry: 59.4\nTP: 58.320184\nSL: 59.999898"
     },
     {
       "key": "BTCUSDT",
@@ -224,6 +191,38 @@
   ],
   "bot10": [
     {
+      "key": "ICPUSDT",
+      "bot_id": "bot10",
+      "bot_name": "Triple Supertrend",
+      "symbol": "ICPUSDT",
+      "direction": "SHORT",
+      "entry": 1.391,
+      "tp": 1.375763,
+      "sl": 1.398618,
+      "score": 82,
+      "provider": "Technical",
+      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+      "status": "waiting_entry",
+      "timestamp": "2027-01-01 08:55:55",
+      "copy_payload": "Coin: ICPUSDT\nSide: SHORT\nTime: 2027-01-01 08:55:55\nEntry: 1.391\nTP: 1.375763\nSL: 1.398618"
+    },
+    {
+      "key": "APTUSDT",
+      "bot_id": "bot10",
+      "bot_name": "Triple Supertrend",
+      "symbol": "APTUSDT",
+      "direction": "SHORT",
+      "entry": 0.3206,
+      "tp": 0.316808,
+      "sl": 0.322496,
+      "score": 82,
+      "provider": "Technical",
+      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
+      "status": "waiting_entry",
+      "timestamp": "2027-01-01 08:55:37",
+      "copy_payload": "Coin: APTUSDT\nSide: SHORT\nTime: 2027-01-01 08:55:37\nEntry: 0.3206\nTP: 0.316808\nSL: 0.322496"
+    },
+    {
       "key": "ADAUSDT",
       "bot_id": "bot10",
       "bot_name": "Triple Supertrend",
@@ -238,38 +237,6 @@
       "status": "waiting_entry",
       "timestamp": "2026-12-31 23:11:24",
       "copy_payload": "Coin: ADAUSDT\nSide: SHORT\nTime: 2026-12-31 23:11:24\nEntry: 0.1242\nTP: 0.121407\nSL: 0.125596"
-    },
-    {
-      "key": "BNBUSDT",
-      "bot_id": "bot10",
-      "bot_name": "Triple Supertrend",
-      "symbol": "BNBUSDT",
-      "direction": "SHORT",
-      "entry": 461.5,
-      "tp": 455.505997,
-      "sl": 464.497002,
-      "score": 82,
-      "provider": "Technical",
-      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-31 23:11:17",
-      "copy_payload": "Coin: BNBUSDT\nSide: SHORT\nTime: 2026-12-31 23:11:17\nEntry: 461.5\nTP: 455.505997\nSL: 464.497002"
-    },
-    {
-      "key": "NEARUSDT",
-      "bot_id": "bot10",
-      "bot_name": "Triple Supertrend",
-      "symbol": "NEARUSDT",
-      "direction": "LONG",
-      "entry": 2.565,
-      "tp": 2.675058,
-      "sl": 2.50997,
-      "score": 82,
-      "provider": "Technical",
-      "reason": "Price + EMA9 + EMA21 + EMA50 all aligned \u2014 triple trend confluence.",
-      "status": "waiting_entry",
-      "timestamp": "2026-12-31 03:52:29",
-      "copy_payload": "Coin: NEARUSDT\nSide: LONG\nTime: 2026-12-31 03:52:29\nEntry: 2.565\nTP: 2.675058\nSL: 2.50997"
     }
   ],
   "bot11": [],
