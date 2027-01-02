@@ -1,5 +1,21 @@
 [
   {
+    "key": "FILUSDT",
+    "bot_id": "bot4",
+    "bot_name": "Scalper Precision",
+    "symbol": "FILUSDT",
+    "direction": "SHORT",
+    "entry": 0.4235,
+    "tp": 0.418834,
+    "sl": 0.427388,
+    "score": 72,
+    "provider": "Technical",
+    "reason": "MACD line just crossed its signal line (fast momentum flip).",
+    "status": "waiting_entry",
+    "timestamp": "2027-01-02 12:06:32",
+    "copy_payload": "Coin: FILUSDT\nSide: SHORT\nTime: 2027-01-02 12:06:32\nEntry: 0.4235\nTP: 0.418834\nSL: 0.427388"
+  },
+  {
     "key": "FETUSDT",
     "bot_id": "bot1",
     "bot_name": "Trend Rider",
@@ -30,22 +46,6 @@
     "status": "waiting_entry",
     "timestamp": "2027-01-02 05:39:51",
     "copy_payload": "Coin: BCHUSDT\nSide: SHORT\nTime: 2027-01-02 05:39:51\nEntry: 177.6\nTP: 173.829943\nSL: 179.694475"
-  },
-  {
-    "key": "NEARUSDT",
-    "bot_id": "bot12",
-    "bot_name": "Pullback Pro V3",
-    "symbol": "NEARUSDT",
-    "direction": "LONG",
-    "entry": 2.542,
-    "tp": 2.588733,
-    "sl": 2.510844,
-    "score": 74,
-    "provider": "Technical",
-    "reason": "1h EMA12/26 trend confirmed + 5m RSI 34.82 aggressive pullback zone.",
-    "status": "waiting_entry",
-    "timestamp": "2027-01-02 05:39:48",
-    "copy_payload": "Coin: NEARUSDT\nSide: LONG\nTime: 2027-01-02 05:39:48\nEntry: 2.542\nTP: 2.588733\nSL: 2.510844"
   },
   {
     "key": "DOTUSDT",
